@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Chris Tutor’s game projects and experience in a small pixel-art dungeon.">
+  <title>Chris Tutor · Portfolio Dungeon</title>
+  <link rel="stylesheet" href="dungeon/dungeon.css?v=10">
+  <script type="module" src="dungeon/main.js?v=4"></script>
+</head>
+<body>
+  <header class="main-site-header">
+    <div class="site-header">
+      <span class="avatar">
+        <img src="images/profile/avatar.png?v=3" alt="" width="60" height="60">
+      </span>
+      <h1>Chris Tutor</h1>
+    </div>
+
+    <nav aria-label="Main navigation">
+      <p>
+      <a href="index.html">About</a> |
+      <a href="experience.html">Experience</a> |
+      <a href="projects.html">Projects</a> |
+      <a href="dungeon.html#games">Games Portfolio: The Game</a> |
+      <a href="baking.html">Baking</a>
+      </p>
+    </nav>
+
+    <hr>
+  </header>
+
+  <main class="portfolio">
+
+    <div class="workspace">
+      <div>
+        <section class="game" aria-labelledby="room-name">
+          <div class="game-header">
+            <h2 id="room-name">Game Projects</h2>
+            <p class="keyboard-help"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Move <kbd>E</kbd> Interact</p>
+          </div>
+          <div class="game-frame">
+            <canvas id="dungeon" width="384" height="288" tabindex="0"
+              aria-label="Portfolio dungeon. Use W, A, S, and D to move and E to interact.">
+              This dungeon requires a browser that supports Canvas.
+            </canvas>
+          </div>
+          <div class="game-footer">
+            <p id="interaction" role="status">Walk up to a computer and press E.</p>
+          </div>
+          <div class="touch-controls" aria-label="Dungeon controls">
+            <div class="d-pad">
+              <button type="button" data-key="w" aria-label="Move up">W</button>
+              <button type="button" data-key="a" aria-label="Move left">A</button>
+              <button type="button" data-key="s" aria-label="Move down">S</button>
+              <button type="button" data-key="d" aria-label="Move right">D</button>
+            </div>
+            <button type="button" class="interact-button" data-key="e">Interact</button>
+          </div>
+        </section>
+      </div>
+
+      <aside class="reading-panel" id="welcome-panel" aria-labelledby="welcome-title">
+        <header class="panel-header">
+          <h2 id="welcome-title">Welcome to my portfolio!</h2>
+        </header>
+        <div class="panel-content">
+          <p> Welcome to my Gameplay Programming porfolio! This dungeon is a playable portfolio that showcases my game projects and experience. You use WASD to move, and E to interact with different enviromental objects that open info about me!</p>
+          <p> You start in Game Projects. From the hub, go left for Experience and right for About Me. Visit all three rooms to unlock a secret fourth room and learn something else about me. Thanks for playing!</p>
+        </div>
+      </aside>
+
+      <aside class="reading-panel" id="reading-panel" aria-labelledby="panel-title" hidden>
+        <header class="panel-header">
+          <h2 id="panel-title" tabindex="-1"></h2>
+          <div class="panel-actions">
+            <a id="panel-open" target="_blank" rel="noopener">Open in new tab</a>
+            <button id="panel-close" type="button">Close</button>
+          </div>
+        </header>
+        <div class="panel-content" id="panel-content"></div>
+      </aside>
+    </div>
+  </main>
+  <dialog class="lab-player" id="lab-player" aria-labelledby="lab-player-title">
+    <header class="panel-header">
+      <h2 id="lab-player-title">Lab 13</h2>
+      <form class="panel-actions" method="dialog">
+        <button type="submit" autofocus>Close player</button>
+      </form>
+    </header>
+    <div id="lab-player-frame"></div>
+  </dialog>
+</body>
+</html>

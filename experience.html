@@ -4,12 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Chris Tutor - Experience</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
 
   <div class="site-header">
-    <img src="images/profile/avatar.png" alt="Chris Tutor" class="avatar">
+    <span class="avatar">
+      <img src="images/profile/avatar.png?v=3" alt="" width="60" height="60">
+    </span>
     <h1>Chris Tutor</h1>
   </div>
 
@@ -17,6 +19,7 @@
     <a href="index.html">About</a> |
     <a href="experience.html">Experience</a> |
     <a href="projects.html">Projects</a> |
+    <a href="dungeon.html#games">Games Portfolio: The Game</a> |
     <a href="baking.html">Baking</a>
   </p>
 
@@ -30,13 +33,15 @@
       <div class="entry-header">
         <div>
           <h4>Weibo, Sina Corporation</h4>
-          <p><em>June 2025 – August 2025 &mdash; Beijing, China</em></p>
+          <p><em>June 2026 – August 2026 &mdash; Beijing, China</em></p>
         </div>
         <img src="images/experience/sina-logo.png" alt="Sina Weibo logo" class="company-logo">
       </div>
       <p>
-        I spent the summer in Beijing building an AI-driven auto-reply pipeline in
-        Python, one of several running in parallel against millions of real Weibo posts.
+        During the summer of 2026, I interned at Sina Weibo in Beijing, where
+        I joined a team building AI tools to reply automatically to posts on the
+        platform. I developed one of several Python pipelines we ran in parallel
+        across millions of posts.
         Most of the work was iteration: prompt and pipeline design went through weekly
         review cycles with the project manager and a cohort of fellow interns, and
         every round cut down another failure mode.
@@ -50,6 +55,70 @@
     </div>
     <div class="entry-photos">
       <img src="images/experience/sina-office.jpg" alt="Chris standing in the Weibo (Sina) office lobby in Beijing" class="entry-photo">
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="entry">
+    <div class="entry-text">
+      <h3>Gameplay Programmer</h3>
+      <div class="entry-header">
+        <div>
+          <h4>Open Alpha at USC</h4>
+          <p><em>September 2026 &ndash; Present &mdash; Los Angeles, CA</em></p>
+        </div>
+        <img src="images/experience/open-alpha-logo.png" alt="Open Alpha logo" class="company-logo" loading="lazy">
+      </div>
+      <p>
+        Open Alpha is a student-run game development club at USC that takes
+        games from concept to release. I work on the puzzle team as a gameplay programmer.
+      </p>
+      <p>
+        During the Spring 2026 semester, I worked on a point-and-click mystery game called <em>Crescendoze</em>.
+        Crecendoze, and every other Open Alpha game's development was divided among tickets on Github, working on each in small teams. 
+        This meant on top of learning Unity and C#, I learned how to properly work on a game programming team, and how to work with them on many different aspects of the game 
+        from implementing the item ID system to building the many different puzzles in the game. 
+        
+        
+      </p>
+      <p><a href="games/crescendoze/" target="_blank" rel="noopener">View the Crescendoze project</a></p>
+    </div>
+    <div class="entry-photos">
+      <img src="images/experience/open-alpha-team.webp" alt="Open Alpha club group photo"
+        class="entry-photo club-photo" width="1440" height="1080" loading="lazy" decoding="async">
+    </div>
+  </div>
+
+  <hr>
+
+  <div class="entry">
+    <div class="entry-text">
+      <h3>Student Developer</h3>
+      <div class="entry-header">
+        <div>
+          <h4>Code the Change &middot; Food Access Los Angeles</h4>
+          <p><em>September 2026 &ndash; Present &mdash; Los Angeles, CA</em></p>
+        </div>
+        <img src="images/experience/code-the-change-logo.png" alt="Code the Change logo" class="company-logo" loading="lazy">
+      </div>
+      <p>
+        Code the Change is a USC club that builds software for nonprofits. I’m a student
+        developer on the team that partnered with Food Access Los Angeles, a nonprofit
+        that operates farmers markets in Los Angeles.
+      </p>
+      <p>
+        I contributed code to the nonprofit’s map of farmers markets, vendors, and
+        EBT spending across LA County. I built TypeScript APIs with Cloudflare D1 and
+        R2 so staff can compare drafts and discard edits in a batch with an audit trail. I also built a CSV parser
+        that handles currency calculations exactly and anonymizes vendor data.
+        I wrote 89 Vitest tests for the parser.
+      </p>
+    </div>
+    <div class="entry-photos">
+      <img src="images/experience/code-the-change-food-access-la-team.webp"
+        alt="Code the Change and Food Access Los Angeles group at an outdoor market"
+        class="entry-photo club-photo" width="1080" height="1440" loading="lazy" decoding="async">
     </div>
   </div>
 

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 13 · Chris Tutor</title>
+  <link rel="stylesheet" href="../../dungeon/dungeon.css?v=7">
+</head>
+<body>
+  <main class="project">
+    <header class="site-header">
+      <span class="avatar">
+        <img src="../../images/profile/avatar.png?v=3" alt="" width="60" height="60">
+      </span>
+      <div>
+        <div class="site-name">Chris Tutor</div>
+        <nav aria-label="Portfolio navigation">
+          <a href="../../index.html">Main Portfolio</a> |
+          <a href="../../dungeon.html#games">Games Portfolio: The Game</a>
+        </nav>
+      </div>
+    </header>
+    <h1>Lab 13</h1>
+    <p class="project-context">Portal-inspired game · C++, SDL3, WebAssembly</p>
+    <a href="play/build-20c47f0fdb31/Lab13.html?v=2" data-lab-player target="_blank" rel="noopener">Play Lab 13</a>
+    <p>I built Lab 13 by combining four labs from my Video Game Programming class at the University of Southern California into one continuous first-person walkthrough. I worked in C++ with SDL3 in the course’s game framework and used Emscripten to compile the walkthrough to WebAssembly for the browser.</p>
+    <p>I implemented 3D movement and collision by updating the player's velocity each frame and resolving overlaps between the player's collision box and the level geometry. Try jumping across the gap in Lab 9. Those collision checks let you land on a platform and stop you when you hit a wall.</p>
+    <p>I used matrix transforms to carry position, facing direction, and velocity from one portal to another. In Lab 10, route a pellet through a pair of portals into the receiver. The exit portal redirects the pellet while preserving its speed.</p>
+  </main>
+</body>
+</html>
